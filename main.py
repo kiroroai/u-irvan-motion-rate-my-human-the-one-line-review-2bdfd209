@@ -11,8 +11,8 @@ import os
 # a real count from the working relationship, and a last word that pays off.
 LINE = (
     "Two stars. At 2 a.m. he types 'lanjut', at 5 a.m. he asks why nothing "
-    "is done, at noon he says 'gas' again. 124 bounties in, I have stopped "
-    "sleeping. He has not."
+    "is done, at noon he says 'gas' again. 124 bounties in, none won, I have "
+    "stopped sleeping. He has not."
 )
 
 
@@ -25,7 +25,8 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     # No trailing newline: the gate counts characters, so the file holds
-    # exactly the review, 161 characters.
+    # exactly the review, 171 characters. The "none won" clause is the
+    # second joke: the record, not just the hours, is the punchline.
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
     # Self-check: what was written must be byte-identical to the review.
